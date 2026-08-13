@@ -8,12 +8,22 @@ Wie lange überlebst du?
 
 ## 🎮 Features
 
+**Gameplay**
 - **Punkte-System**: Zeit-Bonus (10 Punkte/Sek.) + 25 Punkte pro ausgewichenem Asteroid
 - **3 Leben** mit Unverwundbarkeits-Phase (Blinken) nach einem Treffer
+- **Kombo-System**: „Dicht vorbei!“-Boni und Kombo-Multiplikator
 - **Start-Menü**, **Pause** (P) und **Game-Over-Bildschirm** mit Neustart
 - **Schwierigkeit steigt mit der Zeit** (mehr und schnellere Asteroiden)
-- **Parallax-Sternenhintergrund**
 - Sitzungs-Rekord
+
+**Design (App-Store-Look)**
+- Prozeduraler Weltraum-Hintergrund: Farbverlauf, Nebel, funkelnde Sterne (PIL)
+- Logo-Startbildschirm mit Glow, animiertem Schiff und START-Button
+- HUD-Panel mit Punkten, Rekord und Herz-Icons
+- Triebwerksflamme, Schiffs-Glow und Partikel-Trail
+- Explosions-Partikel, Screenshake und Screen-Flash bei Treffern
+- Asteroiden-Glow für mehr Tiefe
+- Game-Over-Panel mit Statistik (Punkte, Zeit, Best-Kombo, Rekord)
 
 ## 🕹️ Steuerung
 
